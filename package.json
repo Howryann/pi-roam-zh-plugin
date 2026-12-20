@@ -1,0 +1,54 @@
+{
+	"name": "pi-roam-zh-plugin",
+	"version": "0.1.0",
+	"description": "Simplified Chinese (zh-Hans) translation plugin for Pi Roam.",
+	"license": "MIT",
+	"author": "Howryann",
+	"type": "module",
+	"keywords": [
+		"pi-roam",
+		"pi",
+		"p4",
+		"plugin",
+		"i18n",
+		"translation",
+		"zh-cn",
+		"zh-hans",
+		"chinese"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Howryann/pi-roam-zh-plugin.git"
+	},
+	"homepage": "https://github.com/Howryann/pi-roam-zh-plugin#readme",
+	"bugs": {
+		"url": "https://github.com/Howryann/pi-roam-zh-plugin/issues"
+	},
+	"files": [
+		"plugin.json",
+		"plugin.ts",
+		"web.ts",
+		"catalogs.ts",
+		"catalogs",
+		"README.md",
+		"CHANGELOG.md",
+		"LICENSE"
+	],
+	"engines": {
+		"node": ">=26.3.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/p4": "^1.10.0"
+	},
+	"devDependencies": {
+		"@earendil-works/p4": "1.10.0",
+		"@biomejs/biome": "2.3.5",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/p4/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\""
+	}
+}

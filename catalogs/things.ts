@@ -1,0 +1,152 @@
+// Simplified Chinese (zh-Hans) catalog for pi.things.
+
+import type { MessagesOf, thingsMessages as messages, Translation } from "@earendil-works/p4/v1";
+
+export const catalog = {
+	namespace: "pi.things",
+	locale: "zh-Hans",
+	messages: {
+		notGiven: "你在此处无权访问此内容。",
+		notAvailable: "不可用",
+		noView: "此处暂无可显示此内容的视图。",
+		selectionUnknown: "此列表不可用。",
+		selectionOwners: "只有所有者可以查看此列表。",
+		targetNamesTooMany: "一次请求的名称过多。",
+		catchingUp: "内容刚刚更新，请稍后重试。",
+		restoreInProgress: "正在恢复中：完成前 Pi 不接受任何更改。",
+		restoreUnderway: "已有恢复操作正在进行。",
+		unknownError: "出了点问题。",
+		notReachable: "无法从此处访问该对象。",
+		tickPresent: "进入",
+		tickRequest: "请求",
+		tickMake: "创建",
+		tickMove: "移动",
+		tickHide: "禁用",
+		tickRename: "重命名",
+		tickShare: "共享",
+		tickSetHome: "为所有人设置主页",
+		tickChange: "管理分组",
+		requestPlaceUnavailable: "该工作区不可用。",
+		requestAskerUnavailable: "发起请求的人员已不可用。",
+		requestTypeUnavailable: "此请求类型不可用。",
+		requestLifetime: "请求不能保持打开这么长时间。",
+		requestRecipients: "有一位或多位接收人无权回复此请求。",
+		requestNobody: "没有人有权回复此请求。",
+		requestQuorum: "此请求所需的回复人数超过了接收人总数。",
+		requestSettled: "此请求已处理完毕。",
+		requestExpired: "此请求已过期。",
+		requestNotReadable: "此请求已不可用。",
+		requestInputInvalid: "请求输入无效。",
+		requestAnswerInvalid: "回复无效。",
+		requestChooseAnswer: "请从提供的选项中选择一项回复。",
+		notOffered: "无法在此处添加此人：请先在你们共享的位置为其分配角色，或向其发送邀请。",
+		groupNotOffered: "此人员分组不可用于授予新权限，请选择其他接收人。",
+		markBelow: "此处已保存了更新的值。",
+		groupNotManaged: "此分组的成员由其管理方更改，不能在此处修改。",
+		ownersOnly: "只有所有者可以执行此操作。",
+		ownerNotRemoved: "无法在此处移除所有者。",
+		personPluginManaged: "此人员由插件管理。",
+		personLocallyManaged: "此人员在 Pi 中管理。",
+		machineOwnerStays: "此 Pi 的本机所有者必须保留所有者身份：所有者链接将以其身份登录。",
+		fromAboveOnly: "此处只能禁用或启用继承的对象。",
+		staysPrivate: "只要其 Agent 在外部持有角色，此工作区就会保持私密。",
+		ownerRow: "所有者在“全局”中的角色源于其所有者身份，无法在此处更改。",
+		roleUnknown: "此处不提供此角色。",
+		noRoleThere: "对方在此处尚无角色：请先为其分配角色。",
+		leafHoldsNoWorkspaces: "此位置不能包含工作区。",
+		appliesOnlyBelow: "此项仅适用于在其下创建的工作区，而此位置不包含任何工作区。",
+		mayNotMake: "你无权在此处创建此对象。",
+		makePeopleOnly: "只有人员才能创建此对象：请让人员代为创建。",
+		makeAgentsNoUse: "Agent 无法使用此类型，因此不能创建它。",
+		makeNeedsViewer: "在此处需要“查看者”角色。",
+		makeNeedsParticipant: "在此处需要“参与者”角色。",
+		makeNeedsEditor: "在此处需要“编辑者”角色。",
+		makeNeedsAdmin: "在此处需要“管理员”角色。",
+		oneHere: "此位置已有一个该对象：请直接编辑它。",
+		notWorkspaceBelow: "这不是当前工作区下的子工作区。",
+		stillMaking: "此对象仍在初始化中，请稍后重试。",
+		restoreFromNearest: "请从其上方最近的未归档工作区中恢复此对象。",
+		mayNotMove: "要移动此对象，你需要在此处及其当前所在位置都拥有“移动”权限，并且是其管理员。",
+		mayNotMoveWorkspace: "要移动此工作区，你需要在其当前所在位置和目标位置都拥有“移动”权限，并且是其管理员。",
+		notMovedHere: "此类型的工作区不能移动到此处。",
+		moveIntoItself: "不能将工作区移动到自身或其下级工作区中。",
+		makeRefused: "无法创建此对象：期间有内容发生了变化，请重试。",
+		keptArchived: "此对象已归档，请先恢复后再使用。",
+		fixedStays: "此对象属于其所在工作区，无法移除或移动。",
+		keptStaysPi: (file: string) => `由当前 Pi 的 ${file} 设定。请编辑该文件以修改或移除。`,
+		keptStaysAdmin: (file: string) => `由本机管理员在 ${file} 中设定。`,
+		keptStaysOrganization: (file: string) => `由你所在的组织在 ${file} 中设定。`,
+		staleConfig: "其配置文件在此期间已更改：已按最新状态生效。",
+		keptOtherwise: "已有其他对象使用此 ID，因此不会从此文件保留。",
+		keptChanged: "此对象不再由此文件保留。",
+		requirementLost: "无法创建此对象：它所依赖的某项内容已对你不可用，请重试。",
+		aThing: "一个对象",
+		workspaces: "工作区",
+		root: "全局",
+		anAgent: "一个 Agent",
+		groupOutsideSubtree: "此分组属于其他工作区：只能在对应工作区及其下级使用。",
+		notHere: "此对象不在此处。",
+		close: "关闭",
+		policyNoMake: (by: string) =>
+			by === "organization" ? "你所在组织的策略不允许创建此对象。" : "设备策略不允许创建此对象。",
+		policyNotListed: (by: string) =>
+			by === "organization" ? "你所在组织的策略仅允许其文件中列出的内容。" : "设备策略仅允许其文件中列出的内容。",
+		policyNotAllowed: (by: string) => (by === "organization" ? "你所在组织的策略不允许" : "设备策略不允许"),
+		policyBeingChecked: "正在检查",
+		policyInvalid: (by: string) =>
+			by === "organization"
+				? "你所在组织针对此项的策略无法应用，因此该项不可用。"
+				: "针对此项的设备策略无法应用，因此该项不可用。",
+		policyGone: "此项已不存在。",
+		policyUnregistered: "其插件未加载，暂不可用。",
+		policyLocked: (by: string) =>
+			by === "pi" ? "在 pi.json 中设定" : by === "organization" ? "由你所在组织的策略设定" : "由设备策略设定",
+		policyUnavailable: "策略尚未应用，请稍后重试。",
+		policyNotAppliedHere: "未在此处应用",
+		policyBeingApplied: "正在应用",
+		policyNotApplied: (by: string) =>
+			by === "pi" ? "无法应用 pi.json" : by === "organization" ? "无法应用你所在组织的策略" : "无法应用设备策略",
+		policyLayerUnreadable: (by: string) =>
+			by === "organization"
+				? "无法读取你所在组织的策略：其限制的内容均不可用。"
+				: "无法读取设备策略：其限制的内容均不可用。",
+		policyBadMatcher: "不是带主机名的网址：该类型不可用。",
+		policyWorkspaceKind: "工作区类型不能被限制。",
+		policyNotRestrictable: "此类型不能被限制。",
+		policyValueNotSeeded: "仅当 Pi 只为某类型维护单个对象时，才支持设置值和锁定。",
+		policyNoSuchField: "此类型没有该字段。",
+		policyFieldInvalid: "此字段的值无效。",
+		policyNoLock: "此类型支持设置值，但不支持锁定。",
+		policyNotAThing: '不是有效的对象名称：请写作 "<kind>:<key>" 或 "<kind>"。',
+		policyFieldOverridden: (by: string): string =>
+			by === "admin"
+				? "改由设备策略设定。"
+				: by === "organization"
+					? "改由你所在组织的策略设定。"
+					: "改由 pi.json 设定。",
+		policyPushUnanswered: "推送未完成。",
+		policyPushFailed: "推送失败，将自动重试。",
+		policyLockWaiting: (seed: string): string => `正在等待 ${seed}`,
+		policyLockFieldFailed: (field: string): string => `无法应用 ${field}`,
+		policyLockNotHeld: "存储中未保存所锁定的值。",
+		policyLockFailed: "无法应用。",
+		policyNeedsRuns: (field: string): string =>
+			`此类型只能禁止创建：没有可${field === "deny" ? "拒绝" : "允许"}的操作，因此不可用。`,
+		policyKept: (by: string) =>
+			by === "pi" ? "由 pi.json 保留。" : by === "organization" ? "由你所在组织的策略保留。" : "由设备策略保留。",
+		policyKeptInside: (by: string) =>
+			by === "pi"
+				? "其中包含由 pi.json 保留的内容：请先将其移出。"
+				: by === "organization"
+					? "其中包含由你所在组织的策略保留的内容：请先将其移出。"
+					: "其中包含由设备策略保留的内容：请先将其移出。",
+		renameFailed: (why: string) => `操作失败：${why}`,
+		textTooLong: "文本长度超过允许上限。",
+		textUnconfirmed: "页面长时间离开期间所做的编辑无法确认，未被保留。",
+		textSplitsCharacter: "替换操作会拆分单个字符。",
+		textMoved: "文本在此期间已重新组织，请重试。",
+		textAgent: "Agent",
+		textNotFound: "文本中未找到要替换的内容。",
+		textNotUnique: "文本中多处匹配要替换的内容。",
+	} satisfies Partial<MessagesOf<typeof messages>>,
+} satisfies Translation;
